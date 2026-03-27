@@ -14,7 +14,7 @@ import (
 	"github.com/grafana/grafana-plugin-sdk-go/backend/log"
 	"github.com/grafana/grafana-plugin-sdk-go/data"
 	"github.com/grafana/grafana-plugin-sdk-go/data/sqlutil"
-	"github.com/mullerpeter/databricks-grafana/pkg/integrations"
+	"github.com/kirankbs/databricks-observability/pkg/integrations"
 	"strconv"
 	"strings"
 	"time"

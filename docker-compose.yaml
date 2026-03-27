@@ -2,8 +2,8 @@ version: '3.0'
 
 services:
   grafana:
-    container_name: 'mullerpeter-databricks-datasource'
-    platform: "linux/amd64"
+    container_name: 'kirankbs-databricks-datasource'
+    platform: "linux/arm64"
     build:
       context: ./.config
       args:
@@ -12,5 +12,5 @@ services:
     ports:
       - 3000:3000/tcp
     volumes:
-      - ./dist:/var/lib/grafana/plugins/mullerpeter-databricks-datasource
+      - ./dist:/var/lib/grafana/plugins/kirankbs-databricks-datasource
       - ./provisioning:/etc/grafana/provisioning

@@ -1,8 +1,8 @@
 # Databricks - Grafana Data Source Backend Plugin
 
-![GitHub Release](https://img.shields.io/github/v/release/mullerpeter/databricks-grafana)
-[![Github All Releases](https://img.shields.io/github/downloads/mullerpeter/databricks-grafana/total.svg)]()
-![Release workflow](https://github.com/mullerpeter/databricks-grafana/actions/workflows/release.yml/badge.svg)
+![GitHub Release](https://img.shields.io/github/v/release/kirankbs/databricks-observability)
+[![Github All Releases](https://img.shields.io/github/downloads/kirankbs/databricks-observability/total.svg)]()
+![Release workflow](https://github.com/kirankbs/databricks-observability/actions/workflows/release.yml/badge.svg)
 
 Grafana Databricks integration allowing direct connection to Databricks to query and visualize Databricks data in Grafana.
 
@@ -10,7 +10,7 @@ Grafana Databricks integration allowing direct connection to Databricks to query
 
 ## Documentation
 
-Read the full [Grafana Data Source Backend Plugin Documentation](https://mullerpeter.github.io/databricks-grafana) for more information.
+Read the full [Grafana Data Source Backend Plugin Documentation](https://kirankbs.github.io/databricks-observability) for more information.
 
 ## Get started with the plugin
 
@@ -21,20 +21,20 @@ For the latest version of the plugin the following requirements need to be met:
 - Grafana Version >= 10.4.1
 
 If you are using an earlier Grafana version try one of the following Plugin Versions:
-- [v1.1.7](https://github.com/mullerpeter/databricks-grafana/releases/tag/v1.1.7) (Supports Grafana Version >= 7.4.0)
-- [v1.2.9](https://github.com/mullerpeter/databricks-grafana/releases/tag/v1.2.9) (Supports Grafana Version >= 9.1.0)
+- [v1.1.7](https://github.com/kirankbs/databricks-observability/releases/tag/v1.1.7) (Supports Grafana Version >= 7.4.0)
+- [v1.2.9](https://github.com/kirankbs/databricks-observability/releases/tag/v1.2.9) (Supports Grafana Version >= 9.1.0)
 
 #### Install the Data Source
 
 1. Install the plugin into the grafana plugin folder:
 ```bash
-grafana-cli --pluginUrl https://github.com/mullerpeter/databricks-grafana/releases/latest/download/mullerpeter-databricks-datasource.zip plugins install mullerpeter-databricks-datasource
+grafana-cli --pluginUrl https://github.com/kirankbs/databricks-observability/releases/latest/download/kirankbs-databricks-datasource.zip plugins install kirankbs-databricks-datasource
 ```
 or
 ```bash
 cd /var/lib/grafana/plugins/
-wget https://github.com/mullerpeter/databricks-grafana/releases/latest/download/mullerpeter-databricks-datasource.zip
-unzip mullerpeter-databricks-datasource.zip
+wget https://github.com/kirankbs/databricks-observability/releases/latest/download/kirankbs-databricks-datasource.zip
+unzip kirankbs-databricks-datasource.zip
 ```
 
 2. Edit the grafana configuration file to allow unsigned plugins:
@@ -42,7 +42,7 @@ unzip mullerpeter-databricks-datasource.zip
 * macOS：/usr/local/etc/grafana/grafana.ini
 ```ini
 [plugins]
-allow_loading_unsigned_plugins = mullerpeter-databricks-datasource
+allow_loading_unsigned_plugins = kirankbs-databricks-datasource
 ```
 Or with docker
 ```bash
@@ -50,7 +50,7 @@ docker run -d \
 -p 3000:3000 \
 -v "$(pwd)"/grafana-plugins:/var/lib/grafana/plugins \
 --name=grafana \
--e "GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS=mullerpeter-databricks-datasource" \
+-e "GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS=kirankbs-databricks-datasource" \
 grafana/grafana
 ```
 
@@ -107,7 +107,7 @@ The Datasource configuration can also be done via a YAML file as described [here
 ```yaml
 datasources:
   - name: Databricks
-    type: mullerpeter-databricks-datasource
+    type: kirankbs-databricks-datasource
     isDefault: true
     jsonData:
       hostname: XXX.cloud.databricks.com

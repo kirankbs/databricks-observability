@@ -5,7 +5,7 @@ import (
 
 	"github.com/grafana/grafana-plugin-sdk-go/backend/datasource"
 	"github.com/grafana/grafana-plugin-sdk-go/backend/log"
-	"github.com/mullerpeter/databricks-grafana/pkg/plugin"
+	"github.com/kirankbs/databricks-observability/pkg/plugin"
 )
 
 func main() {

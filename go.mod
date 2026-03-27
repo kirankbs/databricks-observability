@@ -1,4 +1,4 @@
-module github.com/mullerpeter/databricks-grafana
+module github.com/kirankbs/databricks-observability
 
 go 1.24.1
 
